@@ -29,3 +29,20 @@ Capturing packets
 
 ![wireshark3.png](https://www.eisbahn.jp/fsp/wireshark3.png)
 
+Don't forget clicking "Apply" button...
+
+(2) Select menu "Capture"->"Interfaces...":
+
+![wireshark4.png](https://www.eisbahn.jp/fsp/wireshark4.png)
+
+(3) Check one interface and click "Start" button:
+
+![wireshark5.png](https://www.eisbahn.jp/fsp/wireshark5.png)
+
+Capturing packets started.
+
+(4) Access to the target server's shared foler/directory with your client OS:
+
+![wireshark6.png](https://www.eisbahn.jp/fsp/wireshark6.png)
+
+Basically, it is enough only to connect to the server and open the root directory.
