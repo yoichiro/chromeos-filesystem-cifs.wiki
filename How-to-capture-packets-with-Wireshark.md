@@ -17,3 +17,15 @@ Launching WireShark
 Run the installed Wireshark with each way for your operating system:
 
 ![wireshark1.png](https://www.eisbahn.jp/fsp/wireshark1.png)
+
+Capturing packets
+=================
+
+(1) Enter a filtering expression into the "Filter:" text field:
+
+````
+"tcp.port == 445 && ip.addr == 192.168.0.170" (Specify your server's IP Address)
+````
+
+![wireshark2.png](https://www.eisbahn.jp/fsp/wireshark2.png)
+
