@@ -27,5 +27,5 @@ Capturing packets
 "tcp.port == 445 && ip.addr == 192.168.0.170" (Specify your server's IP Address)
 ````
 
-![wireshark2.png](https://www.eisbahn.jp/fsp/wireshark2.png)
+![wireshark3.png](https://www.eisbahn.jp/fsp/wireshark3.png)
 
