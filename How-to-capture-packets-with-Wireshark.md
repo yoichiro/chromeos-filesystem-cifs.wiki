@@ -6,3 +6,14 @@ Most users said that "I can access to the server from other machines". To improv
 
 To capture packets, you can use a tool named "[Wireshark](https://www.wireshark.org/)".
 
+Downloading and Installing
+==========================
+
+See the Wireshark Download page: [https://www.wireshark.org/download.html](https://www.wireshark.org/download.html)
+
+Launching WireShark
+===================
+
+Run the installed Wireshark with each way for your operating system:
+
+![wireshark1.png](https://www.eisbahn.jp/fsp/wireshark1.png)
