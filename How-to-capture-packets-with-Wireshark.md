@@ -6,19 +6,19 @@ Most users said that "I can access to the server from other machines". To improv
 
 To capture packets, you can use a tool named "[Wireshark](https://www.wireshark.org/)".
 
-Downloading and Installing
+1. Downloading and Installing
 ==========================
 
 See the Wireshark Download page: [https://www.wireshark.org/download.html](https://www.wireshark.org/download.html)
 
-Launching WireShark
+2. Launching WireShark
 ===================
 
 Run the installed Wireshark with each way for your operating system:
 
 ![wireshark1.png](https://www.eisbahn.jp/fsp/wireshark1.png)
 
-Capturing packets
+3. Capturing packets
 =================
 
 (1) Enter a filtering expression into the "Filter:" text field:
@@ -63,7 +63,7 @@ Basically, it is enough only to connect to the server and open the root director
 
 Save the captured packets to a file you specify.
 
-Send the file
+4. Sumitting the file
 =============
 
 * As attached file to Github issue. 
