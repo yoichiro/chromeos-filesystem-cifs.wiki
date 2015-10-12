@@ -45,4 +45,26 @@ Capturing packets started.
 
 ![wireshark6.png](https://www.eisbahn.jp/fsp/wireshark6.png)
 
-Basically, it is enough only to connect to the server and open the root directory.
+Basically, it is enough only to connect to the server and open the root directory. If Wireshark worked, you should see the captured packets list as like below:
+
+![wireshark7.png](https://www.eisbahn.jp/fsp/wireshark7.png)
+
+(5) Disconnect the connection from the target server:
+
+![wireshark8.png](https://www.eisbahn.jp/fsp/wireshark8.png)
+
+(6) Stop the capture by clicking "Stop" button:
+
+![wireshark9.png](https://www.eisbahn.jp/fsp/wireshark9.png)
+
+(7) Select menu "File"->"Save As...":
+
+![wireshark10.png](https://www.eisbahn.jp/fsp/wireshark10.png)
+
+Save the captured packets to a file you specify.
+
+Send the file
+=============
+
+* As attached file to Github issue. 
+* As Email. (yoichiro[at]eisbahn.jp)
