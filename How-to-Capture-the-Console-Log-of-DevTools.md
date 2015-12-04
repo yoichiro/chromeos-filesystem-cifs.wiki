@@ -6,7 +6,7 @@ This page describes how to capture the Console Log.
 
 First, you need to change the debug log level with the following steps:
 
-1. Launch this app.
+1. Launch "File System for Windows".
 1. Click the configuration icon (like the gear image) on the left of bottom.
 1. Change the Log Level to "Trace"
 
