@@ -2,6 +2,16 @@ If you face some problem while you're using this application, feel free to repor
 
 This page describes how to capture the Console Log.
 
+### 0. Change Debug log level
+
+First, you need to change the debug log level with the following steps:
+
+1. Launch this app.
+1. Click the configuration icon (like the gear image) on the left of bottom.
+1. Change the Log Level to "Trace"
+
+After changing this configuration item, reproduce the issue you have.
+
 ### 1. Open the Extension Page
 
 Fill in the URL below in the address bar of the Chrome Web browser.
