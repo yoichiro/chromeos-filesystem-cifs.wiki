@@ -26,6 +26,8 @@ Find this application from the extension page, then click the "background page" 
 
 ![img2.png](https://www.eisbahn.jp/fsp/img2.png)
 
+Note: The image above is for "File System for Dropbox", but you need to click the "background page" link of this "File System for Windows" app.
+
 When its link clicked, the DevTools will be opened.
 
 ### 3. Capture the Console Log
