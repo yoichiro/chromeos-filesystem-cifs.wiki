@@ -30,3 +30,16 @@ var func = function() {
 };
 taskQueue.addTask(func);
 ````
+
+# Process Flow
+
+````
+chrome.fileSystemProvider.on***Requested.addListener(
+  function(options, successCallback, errorCallback) {
+    taskQueue.add(function() {
+      ...
+      taskQueue.shiftAndConsumeTask();
+    });
+  }
+);
+````
