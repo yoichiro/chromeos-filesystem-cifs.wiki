@@ -1,6 +1,6 @@
 This Class provides you an ability of a Queue Mechanism. You can register a new task, and the registered tasks will be executed sequentially.
 
-Actually, this is not a completed queue. Because, you must call __shiftAndConsumeTask()_ function to execute a next task like "non-preemptive multitasking".
+Actually, this is not a completed queue. Because, you must call _shiftAndConsumeTask()_ function to execute a next task like "non-preemptive multitasking".
 
 # How to use
 
