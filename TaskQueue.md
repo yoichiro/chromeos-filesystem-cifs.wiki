@@ -35,8 +35,8 @@ taskQueue.addTask(func);
 
 ````
 chrome.fileSystemProvider.on***Requested.addListener(
-  function(options, successCallback, errorCallback) {
-    taskQueue.add(function() {
+  function(options, successCallback, errorCallback) { <- createEventHandler()
+    taskQueue.add(function() { <- prepare()
       ...
       taskQueue.shiftAndConsumeTask();
     });
